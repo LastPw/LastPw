@@ -22,14 +22,10 @@ I enjoy understanding how software works beneath the surface — from operating 
 
 My main interests include:
 
-* 🦀 Rust & Systems Programming
-* ⚙️ Operating System Development
 * 🔍 Reverse Engineering
 * 🛡️ Cybersecurity & Malware Analysis
 * 🐧 Linux Systems
 * 🌐 Networking
-* 🧠 Computer Architecture
-* 🚀 Open Source Development
 
 I enjoy building challenging projects that force me to understand how computers and software actually work internally.
 
@@ -39,15 +35,9 @@ I enjoy building challenging projects that force me to understand how computers 
 
 Currently focusing on:
 
-* 🦀 Advanced Rust & Systems Programming
 * 🔍 Reverse Engineering
-* 🛡️ Malware Analysis
-* 🧪 Sandbox & Dynamic Analysis
-* 🤖 Machine Learning for Security
-* ⚙️ Operating System Development
 * 🐧 Linux Internals
 * 🌐 Networking & Security
-* 🧠 Computer Architecture
 
 ---
 
@@ -73,42 +63,11 @@ Currently focusing on:
 
 ---
 
-# ⚙️ Systems & Security
-
-Experience and interest in:
-
-* ✓ Systems Programming
-* ✓ Operating System Concepts
-* ✓ Kernel Development
-* ✓ Memory Management
-* ✓ Computer Architecture
-* ✓ Linux Internals
-* ✓ Networking
-* ✓ Reverse Engineering
-* ✓ Malware Analysis
-* ✓ Static & Dynamic Analysis
-* ✓ Security Tool Development
-* ✓ Isolated Execution & Sandboxing
-
----
-
 # 🚀 Featured Projects
 
-## 🖥️ last-kernel
+## ROKH-WAF
 
-An operating system development project focused on exploring low-level system architecture and kernel development.
-
-Focus:
-
-* Kernel development
-* Memory management
-* System architecture
-* Low-level programming
-* Operating system concepts
-
-Repository:
-
-https://github.com/LastPw/last-kernel
+[ROKH web application firewall](https://github.com/LastPw/ROKH-WAF)
 
 ---
 
@@ -146,111 +105,9 @@ https://github.com/LastPw/nexus32
 
 ---
 
-## 🔍 Scanner For Site
+## Call of Duty: Mobile Account Binding Research
 
-A security-focused project for automated web security analysis.
-
-Focus:
-
-* Web security
-* Security testing
-* Automation
-* Vulnerability analysis
-
-Repository:
-
-https://github.com/LastPw/scanner-for-site
-
----
-
-# 🧪 Current Security Project
-
-## 🔬 Reverse Engineering & Malware Analysis Platform
-
-A cross-platform security analysis platform designed to combine:
-
-* Static binary analysis
-* Reverse engineering
-* PE / ELF / APK analysis
-* Malware detection using Machine Learning
-* Cryptographic & obfuscation analysis
-* Isolated sandbox execution
-* Real-time behavioral monitoring
-* Network & certificate analysis
-* Process and filesystem monitoring
-* IOC extraction
-* Static ↔ Dynamic behavior correlation
-
-Built with **Rust** with a strong focus on security, isolation, reliability, and cross-platform support.
-
-Target platforms:
-
-**Linux • Windows • macOS**
-
----
-
-# 📚 Knowledge Areas
-
-<table>
-
-<tr>
-<td>
-
-### ⚙️ Systems
-
-* Operating Systems
-* Rust Systems Programming
-* Linux
-* Kernel Concepts
-* Memory Management
-* Computer Architecture
-
-</td>
-
-<td>
-
-### 🛡️ Security
-
-* Cybersecurity
-* Reverse Engineering
-* Malware Analysis
-* Web Security
-* Network Security
-* Security Tooling
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
-### 💻 Programming
-
-* Rust
-* C
-* Go
-* Python
-
-</td>
-
-<td>
-
-### 🔧 Tools
-
-* Git
-* Linux CLI
-* Docker
-* VS Code
-* Virtual Machines
-* Security Tooling
-
-</td>
-
-</tr>
-
-</table>
+[Two public reports](https://github.com/LastPw/codm-account-binding-research) on login-channel removal and reassignment, with the observed impact and limits of each test.
 
 ---
 
