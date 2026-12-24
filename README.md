@@ -2,7 +2,7 @@
 
 # 👋 Hello, I'm Taha
 
-### 🦀 Systems & Cybersecurity Developer
+### Just a Tech
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Systems+Developer;Rust+Developer;Operating+System+Development;Reverse+Engineering;Cybersecurity+Enthusiast;Linux+Developer;Low-Level+Programming;Open+Source+Developer"/>
 
@@ -165,14 +165,8 @@ https://github.com/LastPw/nexus32
 
 # 🌱 Goals
 
-* Become an advanced Rust systems developer
-* Build serious cybersecurity tools
-* Improve reverse engineering skills
-* Develop reliable sandboxing technologies
-* Explore malware analysis and detection
-* Build powerful open-source systems
-* Deepen understanding of computer architecture
-* Create software that solves real problems
+* Keep improving ROKH-WAF.
+* Write up what I test and what the results actually show.
 
 ---
 
