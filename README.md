@@ -4,7 +4,7 @@
 
 ### Just a Tech
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Systems+Developer;Rust+Developer;Operating+System+Development;Reverse+Engineering;Cybersecurity+Enthusiast;Linux+Developer;Low-Level+Programming;Open+Source+Developer"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Security+Researcher+and+Python+and+C%2B%2B+Dev"/>
 
 <br>
 
