@@ -47,7 +47,7 @@ Currently focusing on:
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,rust,go,c"/>
+<img src="https://skillicons.dev/icons?i=python,rust,go,cpp"/>
 
 </p>
 
